@@ -1,0 +1,23 @@
+{
+  "manifest_version": 2,
+  "name": "QR 图片菜单",
+  "version": "1.0.0",
+  "description": "在图片右键菜单中增加 QR 扫描操作。",
+  "permissions": [
+    "contextMenus",
+    "clipboardWrite",
+    "notifications",
+    "tabs",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": [
+      "dist/background.js"
+    ]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "qr-image-menu@local"
+    }
+  }
+}
